@@ -1,0 +1,46 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Outfit:wght@900&family=JetBrains+Mono:wght@400;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-brand: #7C3AED;
+  --color-brand-green: #10B981;
+  --color-brand-yellow: #FFDC58;
+  --color-bg-main: #F5F5F0;
+  --color-text-main: #1A1A1A;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-main text-text-main font-sans antialiased selection:bg-brand-yellow selection:text-black;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display font-black tracking-tighter uppercase leading-[0.9];
+  }
+}
+
+.brutalist-card {
+  @apply bg-white border-2 border-black shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] transition-all;
+}
+
+.brutalist-border {
+  @apply border-2 border-black;
+}
+
+.brutalist-button {
+  @apply border-2 border-black font-black uppercase text-xs tracking-widest px-6 py-3 transition-all active:translate-x-1 active:translate-y-1 active:shadow-none;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-transparent border-l border-black;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-black border-2 border-black;
+}

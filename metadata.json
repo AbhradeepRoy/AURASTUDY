@@ -1,0 +1,13 @@
+{
+  "name": "Aura Study",
+  "description": "An AI-powered academic companion that solves doubts via image, text, and voice, generating step-by-step videos, presentations, and interactive tutor sessions.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "image_analysis",
+    "voice_to_text",
+    "content_generation"
+  ]
+}
